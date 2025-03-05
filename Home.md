@@ -4,4 +4,8 @@ Motor Drivers:
 [https://github.com/CytronTechnologies/CytronMotorDriver](https://github.com/CytronTechnologies/CytronMotorDriver)
 Forked version 5 March 2025 (https://github.com/scular-HCC/CytronMotorDriver)
 
+L298P Motor Driver:
+https://protosupplies.com/product/l298p-motor-driver-shield/
+
+
 
