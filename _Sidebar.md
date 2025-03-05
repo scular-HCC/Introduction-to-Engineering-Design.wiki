@@ -1,4 +1,1 @@
-Welcome
-MotorShields
-Suppliers
-Projects
+This is the custom ENES 100 Sidebar
