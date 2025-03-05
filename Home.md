@@ -8,11 +8,14 @@ Below is a collection of useful information for ENES 100
 ### L298P Motor Driver:
 https://protosupplies.com/product/l298p-motor-driver-shield/
 
-## Supplies:
-### McMasterCarr.com
-### Amazon.com
-### GlobalIndustrial.com
-### MSCDirect.com
+## Supplies
+Supplies can be ordered from almost anywhere; however, the following suppliers we have had good success with timely accurate deliveries: 
+### [McMasterCarr.com](McMasterCarr.com)
+### [Amazon.com](Amazon.com)
+### [GlobalIndustrial.com](GlobalIndustrial.com)
+### [MSCDirect.com](MSCDirect.com)
+
+
 
 
 
