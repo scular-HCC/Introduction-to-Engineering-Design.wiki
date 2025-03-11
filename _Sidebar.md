@@ -1,1 +1,1 @@
-This is the custom ENES 100 Sidebar
+This is the custom Introduction to Engineering Design Sidebar
