@@ -1,5 +1,5 @@
-# Welcome to the ENES_100 wiki!
-Below is a collection of useful information for ENES 100
+# Welcome to the Introduction to Engineering Design wiki!
+Below is a collection of useful information for introduction to engineering classes.
 
 ## Motor Drivers:
 ### [https://github.com/CytronTechnologies/CytronMotorDriver](https://github.com/CytronTechnologies/CytronMotorDriver)
