@@ -1,1 +1,1 @@
-Testing Custom Footer for ENES100
+Testing Custom Footer for Introduction to Engineering Design
